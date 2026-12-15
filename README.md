@@ -1,4 +1,7 @@
-# Llama Stack Workshop Materials
+# Fantaco Red Hat One 2026
+
+Maintained by [@msugur](https://github.com/msugur). This project is based on
+work originally published by [burrsutter](https://github.com/burrsutter/fantaco-redhat-one-2026).
 
 ![Architecture Diagram](./simple-agent-langgraph/architecture_diagram.png)
 
